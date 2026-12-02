@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.4 (2026-12-02)
+
+- Works with Attune 16001-46. Dungeon and raid steps, which Attune now tints orange and red, keep their state colour
+  instead of falling back to the neutral look, and show Attune's orange or red edge. The new "Follow up" box under
+  dungeon chains gets the same frame as the "Inside the dungeon" box.
+
 ## 0.2.3 (2026-11-19)
 
 - Works with Attune 16001-43. Search finds the quests of the new dungeons (The Drowned City, Krol'dok Stronghold,
