@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.5 (2026-12-08)
+
+- Options in EllesmereUI: the page "General" under General is now "Language & integration". Fixed: with another
+  pack loaded, that page could show the other pack's options instead of its own.
+
 ## 0.2.4 (2026-12-02)
 
 - Works with Attune 16001-46. Dungeon and raid steps, which Attune now tints orange and red, keep their state colour
