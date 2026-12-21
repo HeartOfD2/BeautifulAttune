@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.6 (2026-12-21)
+
+- Works with Attune 16001-52, including its colour-blind mode: progress and dungeon colours follow Attune's setting at once.
+
 ## 0.2.5 (2026-12-08)
 
 - Options in EllesmereUI: the page "General" under General is now "Language & integration". Fixed: with another
