@@ -20,13 +20,15 @@ status, surveys and data stay exactly as they are. BeautifulAttune only changes 
 
 ![themes](docs/screenshots/03-themes.png)
 
-![options attune](docs/screenshots/04-options-attune.png)
+![next window](docs/screenshots/04-next-window.png)
 
-![next window](docs/screenshots/05-next-window.png)
+![options look](docs/screenshots/05-options-look.png)
 
-![search and zoom](docs/screenshots/06-search-and-zoom.png)
+![options search](docs/screenshots/06-options-search.png)
 
-![parts](docs/screenshots/07-parts.png)
+![options parts](docs/screenshots/07-options-parts.png)
+
+![appearance](docs/screenshots/08-appearance.png)
 
 ## Features
 
@@ -49,8 +51,7 @@ status, surveys and data stay exactly as they are. BeautifulAttune only changes 
 - **Looks** – thirteen themes (Standard, Graphite, Midnight, Frost, Nord, Emerald, Ember, High contrast, Light, Rosé,
   Parchment, Classic and, with EllesmereUI, EllesmereUI) with a gallery and a theme editor for your own themes,
   accent colour of the theme, of your class or of your choice, and bundled fonts (Inter, Fira Sans, Barlow) or the game
-  font. With **EllesmereUI** the accent colour, font and language follow EllesmereUI, and the settings also appear in its
-  options window ("Attune Skin").
+  font. With **EllesmereUI** the accent colour, font and language follow EllesmereUI.
 - **Safe** – if a new Attune version changes something, only the affected part of the skin switches off; Attune stays
   fully usable and `/battune diag` shows what is missing. Each part of the skin can be switched off in the settings.
 - **Languages** – English and German.
@@ -59,8 +60,7 @@ status, surveys and data stay exactly as they are. BeautifulAttune only changes 
 
 | Command | Effect |
 |---|---|
-| `/battune` | settings of the Attune skin (in EllesmereUI when it is installed and the integration is on) |
-| `/battune eui` | the settings in EllesmereUI |
+| `/battune` | settings of the Attune skin |
 | `/battune attune` | open or close the Attune window |
 | `/battune diag` | versions, Attune parts and modules (for bug reports) |
 | `/battune reset` | reset the Attune skin settings (asks first) |

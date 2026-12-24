@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.7 (2026-12-24)
+
+**Merry Christmas, and thank you for using BeautifulAttune!** Have a wonderful holiday season.
+
+- Options: everything is in our own window now, sorted by topic. The section in EllesmereUI's options is gone; accent,
+  font and language still follow EllesmereUI.
+- Resetting the options reloads the interface reliably.
+- New icon.
+
 ## 0.2.6 (2026-12-21)
 
 - Works with Attune 16001-52, including its colour-blind mode: progress and dungeon colours follow Attune's setting at once.

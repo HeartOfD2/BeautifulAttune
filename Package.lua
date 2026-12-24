@@ -6,7 +6,6 @@ ns.PACKAGE = {
     db = "BeautifulAttuneDB",
     slash = { "/beautifulattune" },
     color = "0cd29d",
-    pluginLabel = "Attune Skin",
     defaultTheme = "midnight",
     packs = {
         { key = "Attune", addon = "BeautifulAttune_Skin", title = "Attune", requires = "Attune",

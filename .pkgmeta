@@ -13,5 +13,8 @@ manual-changelog:
   filename: CHANGELOG.md
   markup-type: markdown
 
+required-dependencies:
+  - attune
+
 optional-dependencies:
   - ellesmereui

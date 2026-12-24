@@ -4,7 +4,7 @@
 ## Notes: A modern, searchable look for the Attune addon. EllesmereUI is optional.
 ## Notes-deDE: Ein modernes, durchsuchbares Aussehen für das Addon Attune. EllesmereUI ist optional.
 ## Author: HeartOfD2
-## Version: 0.2.6
+## Version: 0.2.7
 ## X-Curse-Project-ID: 1754752
 ## X-Website: https://github.com/HeartOfD2/BeautifulAttune
 ## Category: Quests
@@ -19,6 +19,7 @@ Locales\enUS.lua
 Locales\deDE.lua
 Package.lua
 Core\Core.lua
+Core\PackCore.lua
 Core\Bindings.lua
 Core\Env.lua
 Core\EUI.lua
@@ -29,6 +30,6 @@ UI\KitForms.lua
 UI\ThemeEditor.lua
 UI\MinimapButton.lua
 Settings\Settings.lua
+Settings\Rows.lua
 Settings\OptionsWindow.lua
-Settings\EUIPages.lua
 Settings\GamePanel.lua
