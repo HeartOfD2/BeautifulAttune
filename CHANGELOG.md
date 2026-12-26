@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.8 (2026-12-26)
+
+- Works with Attune 16001-54: the new dragon frame of dungeon steps no longer floats on our cards.
+
 ## 0.2.7 (2026-12-24)
 
 **Merry Christmas, and thank you for using BeautifulAttune!** Have a wonderful holiday season.
