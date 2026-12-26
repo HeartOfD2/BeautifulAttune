@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.9 (2026-12-27)
+
+- Fixed: dark text on buttons, active filters and card badges could show as a black smear. That happened with EllesmereUI's
+  font set to an outline and a light accent colour. Dark text now goes without the outline, on the light themes too; light
+  text keeps it.
+
 ## 0.2.8 (2026-12-26)
 
 - Works with Attune 16001-54: the new dragon frame of dungeon steps no longer floats on our cards.
